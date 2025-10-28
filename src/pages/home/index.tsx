@@ -2,6 +2,8 @@ import { api } from "../../services/api";
 import { useEffect, useState, useContext } from "react";
 import { BsCartPlus } from "react-icons/bs";
 import { CartContext } from "../../contexts/CartContext";
+import { Link } from "react-router-dom";
+
 import toast from "react-hot-toast";
 
 export interface ProductProps {
@@ -47,10 +49,11 @@ export function Home() {
 
         <div className="grid grid-cols-1 gap-6 md:grid-cols-4 lg:grid-cols-5">
           {products.map((product) => (
-            <section key={product.id} className="w-full">
-              <img src={product.cover} alt={product.title} />
-              <p className="font-medium mt-1 mb-1">{product.title}</p>
-
+            <section key={product.id} className="w-full cursor-pointer">
+              <Link to={`/detail/${product.id}`}>
+                <img src={product.cover} alt={product.title} />
+                <p className="font-medium mt-1 mb-1">{product.title}</p>
+              </Link>
               <div className="flex gap-3 items-center">
                 <strong className="text-zinc-700/90 text-center">
                   {product.price}

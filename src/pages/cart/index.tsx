@@ -51,7 +51,9 @@ export function Cart() {
           </strong>
         </section>
       ))}
-      {cart.length !== 0 && <p className="font-bold mt-4">Total: {total}</p>}
+      {cart.length !== 0 && (
+        <p className="font-bold mt-4 ml-4">Total: {total}</p>
+      )}
     </div>
   );
 }
