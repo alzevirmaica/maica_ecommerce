@@ -5,66 +5,51 @@ O projeto foi criado com foco em simplicidade e didática, integrando conceitos 
 
 🚀 Tecnologias utilizadas
 
-React (Vite)
+- React (Vite)
 
-TypeScript
+- TypeScript
+ 
+- React Router DOM
 
-React Router DOM
+- Context API
 
-Context API
+- Axios
 
-Axios
+- TailwindCSS
 
-TailwindCSS
+- React Hot Toast
 
-React Hot Toast
-
-React Icons
+- React Icons
 
 📦 Funcionalidades
 🏠 Página Inicial (Home)
 
-Exibe a listagem de produtos disponíveis.
+- Exibe a listagem de produtos disponíveis.
 
-Cada produto possui imagem, título e preço.
+- Cada produto possui imagem, título e preço.
 
-Botão para adicionar ao carrinho.
+- Botão para adicionar ao carrinho.
 
-Redirecionamento para a página de detalhes do produto.
+- Redirecionamento para a página de detalhes do produto.
 
 🛒 Carrinho (Cart)
 
-Exibe todos os produtos adicionados ao carrinho.
+- Exibe todos os produtos adicionados ao carrinho.
 
-Permite aumentar ou diminuir a quantidade de itens.
+- Permite aumentar ou diminuir a quantidade de itens.
 
-Atualiza automaticamente o valor total da compra.
+- Atualiza automaticamente o valor total da compra.
 
-Caso o carrinho esteja vazio, exibe uma mensagem com botão para voltar aos produtos.
+- Caso o carrinho esteja vazio, exibe uma mensagem com botão para voltar aos produtos.
 
 🧠 Contexto de Carrinho
 
-Gerenciado pelo arquivo CartContext.tsx, o contexto é responsável por:
+- Gerenciado pelo arquivo CartContext.tsx, o contexto é responsável por:
 
-Armazenar os itens no carrinho.
+- Armazenar os itens no carrinho.
 
-Calcular o valor total.
+- Calcular o valor total.
 
-Adicionar e remover produtos.
+- Adicionar e remover produtos.
 
-Persistir a lógica de negócios em um único local.
-
-⚙️ Como rodar o projeto
-1️⃣ Clonar o repositório
-git clone https://github.com/seuusuario/petshop-ecommerce.git
-cd petshop-ecommerce
-
-2️⃣ Instalar dependências
-npm install
-
-3️⃣ Executar o projeto
-npm run dev
-
-
-A aplicação estará disponível em:
-👉 http://localhost:5173
+- Centralizar a lógica de estado e comportamento do carrinho.
